@@ -1,0 +1,12 @@
+out/
+build/
+.vs/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.exp
+*.lib
+third_party/
+test_output/
+
